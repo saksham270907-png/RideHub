@@ -96,7 +96,7 @@ RideHub/
 
 ## 🚀 Project Goal
 
-The goal of RideHub is to develop a simple and efficient ride-sharing platform while applying practical software development concepts, including Java programming, database management, backend development and frontend integration.
+The goal of RideHub is to develop a simple and efficient ride-sharing platform while applying practical software development concepts, including Java programming, database management, backend development and frontend integration
 
 ---
 
