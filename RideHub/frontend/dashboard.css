@@ -1,0 +1,255 @@
+/* =================================
+   RIDEHUB - DRIVER DASHBOARD
+================================= */
+
+.dashboard-container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 65px 8%;
+}
+
+/* DASHBOARD HEADING */
+
+.dashboard-heading {
+    margin-bottom: 45px;
+}
+
+.dashboard-heading h1 {
+    font-size: clamp(35px, 4vw, 50px);
+    letter-spacing: -2px;
+    margin-bottom: 15px;
+}
+
+.dashboard-heading h1 span {
+    color: #999;
+}
+
+.dashboard-heading > p:last-child {
+    color: #999;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* DASHBOARD CARDS */
+
+.dashboard-card {
+    background: #141415;
+    border: 1px solid #292929;
+    border-radius: 12px;
+    padding: 38px;
+    margin-bottom: 30px;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 35px;
+}
+
+.section-heading h2 {
+    font-size: 30px;
+    letter-spacing: -1px;
+    margin-bottom: 10px;
+}
+
+.card-description {
+    color: #999;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.card-number {
+    color: #666;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+/* FORM GRID */
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.form-group label {
+    color: #ccc;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 15px;
+    background: #0d0d0e;
+    border: 1px solid #383838;
+    border-radius: 6px;
+    color: white;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+}
+
+.form-group input:focus {
+    border-color: #999;
+}
+
+.form-group input::placeholder {
+    color: #666;
+}
+
+.form-group input::-webkit-calendar-picker-indicator {
+    filter: invert(1);
+    cursor: pointer;
+}
+
+/* PUBLISH BUTTON */
+
+.publish-btn {
+    margin-top: 32px;
+    padding: 16px 28px;
+    background: #e5e5e5;
+    color: #111;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.publish-btn:hover {
+    background: #bdbdbd;
+}
+
+.publish-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* FORM MESSAGE */
+
+.form-message {
+    margin-top: 18px;
+    font-size: 13px;
+    line-height: 1.6;
+    color: #aaa;
+}
+
+/* MY RIDES */
+
+.my-rides-card {
+    min-height: 220px;
+}
+
+.empty-rides {
+    padding: 30px;
+    text-align: center;
+    background: #0d0d0e;
+    border: 1px dashed #383838;
+    border-radius: 8px;
+    color: #777;
+    font-size: 14px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 700px) {
+
+    .dashboard-container {
+        padding: 45px 6%;
+    }
+
+    .dashboard-card {
+        padding: 25px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboard-heading h1 {
+        font-size: 36px;
+    }
+
+    .section-heading h2 {
+        font-size: 25px;
+    }
+
+    .publish-btn {
+        width: 100%;
+    }
+}
+
+/* DRIVER BOOKING REQUESTS */
+
+.booking-request-card {
+    background: #151515;
+    border: 1px solid #333;
+    border-radius: 12px;
+    padding: 22px;
+    margin: 18px 0;
+    transition: 0.3s ease;
+}
+
+.booking-request-card:hover {
+    border-color: #c9a227;
+    transform: translateY(-3px);
+}
+
+.booking-request-card h3 {
+    color: #d4af37;
+    margin-bottom: 15px;
+}
+
+.booking-request-card p {
+    color: #ccc;
+    margin: 10px 0;
+    font-size: 14px;
+}
+
+.booking-status {
+    margin-top: 15px;
+    color: #d4af37 !important;
+    font-weight: bold;
+}
+
+.booking-actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 18px;
+}
+
+.accept-booking-btn,
+.reject-booking-btn {
+    padding: 10px 22px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.accept-booking-btn {
+    background: #d4af37;
+    color: #111;
+}
+
+.accept-booking-btn:hover {
+    background: #f0cc55;
+}
+
+.reject-booking-btn {
+    background: #292929;
+    color: #ff6b6b;
+    border: 1px solid #773333;
+}
+
+.reject-booking-btn:hover {
+    background: #492020;
+}

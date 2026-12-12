@@ -1,0 +1,156 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login | RideHub</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+
+        <div class="logo">
+            Ride<span>Hub.</span>
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+        </nav>
+
+    </header>
+
+
+    <main class="auth-container">
+
+        <div class="auth-box">
+
+            <p class="eyebrow">WELCOME TO RIDEHUB</p>
+
+            <h1>Your journey<br>starts here.</h1>
+
+            <p class="auth-description">
+                Sign in to continue your journey with RideHub.
+            </p>
+
+
+            <!-- Account Type -->
+            <div class="role-selection">
+
+                <button type="button" class="role-btn active" data-role="PASSENGER">
+                    Passenger
+                </button>
+
+                <button type="button" class="role-btn" data-role="DRIVER">
+                    Driver
+                </button>
+
+            </div>
+
+
+            <!-- Login Form -->
+            <form id="loginForm">
+
+                <label>Username</label>
+
+                <input
+                    type="text"
+                    id="username"
+                    placeholder="Enter your username"
+                    required
+                >
+
+                <label>Password</label>
+
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Enter your password"
+                    required
+                >
+
+                <button type="submit" class="auth-submit">
+                    Login to RideHub →
+                </button>
+
+            </form>
+
+
+            <p class="auth-switch">
+                Don't have an account?
+                <a href="#" id="showRegister">Create Account</a>
+            </p>
+
+
+            <!-- Registration Form -->
+            <form id="registerForm" class="hidden">
+
+                <label>Full Name</label>
+
+                <input
+                    type="text"
+                    id="fullName"
+                    placeholder="Enter your full name"
+                    required
+                >
+
+                <label>Username</label>
+
+                <input
+                    type="text"
+                    id="newUsername"
+                    placeholder="Choose a username"
+                    required
+                >
+
+                <label>Password</label>
+
+                <input
+                    type="password"
+                    id="newPassword"
+                    placeholder="Minimum 4 characters"
+                    minlength="4"
+                    required
+                >
+
+                <div id="phoneGroup" class="hidden">
+                    <label>Phone Number</label>
+
+                    <input
+                        type="tel"
+                        id="phone"
+                        placeholder="Enter your phone number"
+                    >
+                </div>
+
+                <button type="submit" class="auth-submit">
+                    Create Account →
+                </button>
+
+                <p class="auth-switch">
+                    Already have an account?
+                    <a href="#" id="showLogin">Login</a>
+                </p>
+
+            </form>
+
+        </div>
+
+    </main>
+
+
+    <footer>
+        <div class="logo">Ride<span>Hub.</span></div>
+        <p>© 2026 RideHub. Share the Journey.</p>
+    </footer>
+
+
+    <script src="auth.js"></script>
+
+</body>
+</html>

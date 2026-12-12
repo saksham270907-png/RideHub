@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Passenger Dashboard | RideHub</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="passenger-dashboard.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header class="dashboard-navbar">
+
+        <div class="logo">
+            Ride<span>Hub.</span>
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="#searchSection">Search Rides</a>
+            <a href="#bookingsSection">My Bookings</a>
+            <button id="logoutButton">Logout</button>
+        </nav>
+
+    </header>
+
+
+    <!-- Main Dashboard -->
+    <main class="passenger-dashboard">
+
+        <section class="welcome-section">
+            <h1>Welcome, <span id="passengerName">Passenger</span>!</h1>
+            <p>Find your next ride and share the journey.</p>
+        </section>
+
+
+        <!-- Search Rides -->
+        <section class="dashboard-section" id="searchSection">
+
+            <div class="section-heading">
+                <h2>Find Your Ride</h2>
+                <p>Search for available rides matching your journey.</p>
+            </div>
+
+            <form id="searchRideForm" class="search-ride-form">
+
+                <div class="form-group">
+                    <label for="source">From</label>
+                    <input
+                        type="text"
+                        id="source"
+                        placeholder="Enter starting city"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="destination">To</label>
+                    <input
+                        type="text"
+                        id="destination"
+                        placeholder="Enter destination city"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="date">Travel Date</label>
+                    <input
+                        type="date"
+                        id="date"
+                        required>
+                </div>
+
+                <button type="submit" id="searchButton">
+                    Search Rides
+                </button>
+
+            </form>
+
+            <p id="searchMessage"></p>
+
+            <div id="ridesList" class="rides-list">
+                <p class="empty-message">
+                    Search for a ride to see available journeys.
+                </p>
+            </div>
+
+        </section>
+
+
+        <!-- My Bookings -->
+        <section class="dashboard-section" id="bookingsSection">
+
+            <div class="section-heading">
+                <h2>My Bookings</h2>
+                <p>Track the status of your ride requests.</p>
+            </div>
+
+            <div id="myBookingsList" class="bookings-list">
+                <p class="empty-message">
+                    Your bookings will appear here.
+                </p>
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- JavaScript -->
+    <script src="passenger.js"></script>
+
+</body>
+
+</html>

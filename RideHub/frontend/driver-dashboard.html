@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Driver Dashboard | RideHub</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <header class="navbar">
+
+        <div class="logo">
+            Ride<span>Hub.</span>
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="#offerRide">Offer Ride</a>
+            <a href="#myRides">My Rides</a>
+            <a href="#bookingRequests">Booking Requests</a>
+        </nav>
+
+        <div class="nav-buttons">
+            <button class="login-btn" id="logoutButton">
+                Logout
+            </button>
+        </div>
+
+    </header>
+
+
+    <!-- DASHBOARD -->
+
+    <main class="dashboard-container">
+
+        <section class="dashboard-heading">
+
+            <p class="eyebrow">DRIVER DASHBOARD</p>
+
+            <h1>Welcome back, <span id="driverName">Driver</span>.</h1>
+
+            <p>
+                Manage your journeys and share your rides with passengers.
+            </p>
+
+        </section>
+
+
+        <!-- OFFER RIDE FORM -->
+
+        <section class="dashboard-card" id="offerRide">
+
+            <div class="section-heading">
+
+                <div>
+                    <p class="eyebrow">NEW JOURNEY</p>
+                    <h2>Offer a Ride</h2>
+                    <p class="card-description">
+                        Enter your journey details to publish a new ride.
+                    </p>
+                </div>
+
+                <span class="card-number">01</span>
+
+            </div>
+
+
+            <form id="offerRideForm">
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label for="source">Starting Location</label>
+                        <input
+                            type="text"
+                            id="source"
+                            placeholder="e.g. Chandigarh"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="destination">Destination</label>
+                        <input
+                            type="text"
+                            id="destination"
+                            placeholder="e.g. Delhi"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="date">Journey Date</label>
+                        <input
+                            type="date"
+                            id="date"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="departureTime">Departure Time</label>
+                        <input
+                            type="time"
+                            id="departureTime"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="vehicle">Vehicle</label>
+                        <input
+                            type="text"
+                            id="vehicle"
+                            placeholder="e.g. Swift Dzire"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="seats">Available Seats</label>
+                        <input
+                            type="number"
+                            id="seats"
+                            min="1"
+                            max="8"
+                            placeholder="e.g. 3"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="fare">Fare Per Seat (₹)</label>
+                        <input
+                            type="number"
+                            id="fare"
+                            min="1"
+                            step="0.01"
+                            placeholder="e.g. 500"
+                            required
+                        >
+                    </div>
+
+                </div>
+
+
+                <button type="submit" class="publish-btn" id="publishButton">
+                    Publish Ride →
+                </button>
+
+                <p id="formMessage" class="form-message"></p>
+
+            </form>
+
+        </section>
+
+
+        <!-- MY RIDES -->
+
+        <section class="dashboard-card my-rides-card" id="myRides">
+
+            <div class="section-heading">
+
+                <div>
+                    <p class="eyebrow">YOUR JOURNEYS</p>
+                    <h2>My Rides</h2>
+                    <p class="card-description">
+                        Your published rides will appear here.
+                    </p>
+                </div>
+
+                <span class="card-number">02</span>
+
+            </div>
+
+            <div id="myRidesList" class="empty-rides">
+                <p>No rides displayed yet.</p>
+            </div>
+
+        </section>
+
+
+        <!-- BOOKING REQUESTS -->
+
+        <section class="dashboard-card" id="bookingRequests">
+
+            <div class="section-heading">
+
+                <div>
+                    <p class="eyebrow">PASSENGER REQUESTS</p>
+                    <h2>Booking Requests</h2>
+                    <p class="card-description">
+                        View passenger requests and accept or reject bookings.
+                    </p>
+                </div>
+
+                <span class="card-number">03</span>
+
+            </div>
+
+            <div id="driverBookingsList" class="empty-rides">
+                <p>Loading booking requests...</p>
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+        <div class="logo">Ride<span>Hub.</span></div>
+        <p>© 2026 RideHub. Share the Journey.</p>
+    </footer>
+
+
+    <script src="dashboard.js"></script>
+    <script src="driver-bookings.js"></script>
+
+</body>
+</html>
